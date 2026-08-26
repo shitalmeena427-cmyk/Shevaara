@@ -76,9 +76,7 @@ $conn->close();
 require_once 'vendor/autoload.php';
 
 // init configuration
-$clientID = '285362077947-japuilfkkda0o74uka51tt9i2i93lhb5.apps.googleusercontent.com';
-$clientSecret = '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';
-$redirectUri = 'https://safeshe.gt.tc/index.html';
+
 
 // create Client Request to access Google API
 $client = new Google_Client();
